@@ -65,68 +65,195 @@
 - Computer Networks
 - Operating Systems
 
-**Project**
+# Learning Roadmap
+
+## B.Tech CSE – K.R. Mangalam University
+
+**Student:** Himanshu
+
+**Programme:** B.Tech Computer Science and Engineering
+
+**Specialisation:** Track A – Software / Full-Stack Development
+
+## Starting Skill Assessment
+
+| Skill | Level |
+|---|---|
+| Python | 2 – Beginner |
+| Linux / Bash | 2 – Beginner |
+| Git / GitHub | 2 – Beginner |
+| DSA | 1 – Beginner |
+| Databases | 1 – Beginner |
+| Web Development | 2 – Beginner |
+
+## Semester 1 – Foundations
+
+### Core Skills
+- Python programming fundamentals
+- Linux terminal commands
+- Git and GitHub workflows
+- Binary number systems
+- Basic HTML, CSS and JavaScript
+
+### University Subjects
+- CSE103 Lab
+- Digital Electronics
+- Introduction to Computing Systems
+- Engineering Mathematics
+- CS Fundamentals and Career Pathways
+
+### Projects
+- CSE103 Lab Portfolio
+- JavaScript Quiz Game
+- GitHub Profile README
+
+### Certification Target
+- HackerRank Python Basic
+
+### Platforms
+- HackerRank
+- GitHub
+- freeCodeCamp
+
+### Weekly Habit
+- Study technical skills for 2–3 hours every week outside college lab hours.
+
+### Three Monthly Targets
+1. Upload CSE103 lab exercises to GitHub.
+2. Solve at least 20 beginner Python problems.
+3. Complete and document my JavaScript Quiz Game.
+
+## Semester 2 – Core Computer Science
+
+### Core Skills
+- Data Structures and Algorithms
+- Python Object-Oriented Programming
+- C++ basics
+- Functions and file handling
+
+### Project
+- DSA Implementation Repository
+- Implement at least five data structures from scratch.
+
+### Certification Target
+- NPTEL Python course, if available.
+
+### Platforms
+- LeetCode
+- GeeksforGeeks
+- HackerRank
+
+### Goal
+- Solve 50 beginner-level coding problems.
+
+## Semester 3 – Intermediate Development
+
+### Core Skills
+- HTML, CSS and JavaScript
+- MySQL and SQL
+- Database Management Systems
+- Computer Networks
+- Operating Systems
+
+### Project
 - Student Record Management System using Python and MySQL.
 
-**Goal:** Build database and web development skills.
+### Certification Target
+- Google IT Support Certificate or relevant learning course.
+
+### Platforms
+- HackerRank SQL
+- freeCodeCamp
+
+### Goal
+- Build strong database and web development skills.
 
 ## Semester 4 – Advanced Development
 
-**Skills**
+### Core Skills
 - Flask or Django
 - REST API development
 - Software Engineering
-- DSA and backend development
+- Design and Analysis of Algorithms
+- Backend development
 
-**Project**
+### Project
 - Full-stack Task Manager Application.
 
-**Certification Target:** AWS Cloud learning pathway.
+### Certification Target
+- AWS Cloud learning pathway.
 
-**Goal:** Start applying for internships.
+### Platforms
+- LeetCode
+- GitHub
+- AWS Skill Builder
+
+### Career Goal
+- Start applying for internships and connect with professionals.
 
 ## Semester 5 – Specialisation
 
-**Track A: Software / Full-Stack Development**
+### Chosen Track
+Track A – Software / Full-Stack Development
 
-**Skills**
+### Core Skills
 - React.js
 - Node.js
 - MongoDB
 - REST APIs
 - Docker basics
+- Frontend and backend integration
 
-**Projects**
+### Projects
 - Build two full-stack projects.
 - Deploy and document projects on GitHub.
 
-**Personal Project Idea**
+### Personal Project Idea
 - Digital Eye – Wearable Obstacle Detection System for visually impaired people using Arduino Nano, sensors and a buzzer.
 
-**Goal:** Complete a summer internship.
+### Certification Target
+- Meta Front-End Developer Certificate or equivalent learning pathway.
+
+### Career Goal
+- Complete a summer internship and improve practical development skills.
 
 ## Semester 6 – Industry Ready
 
-**Skills**
+### Core Skills
 - Advanced full-stack development
-- Software testing
 - Project deployment
-- Interview preparation
+- Software testing
+- DSA and interview preparation
 
-**Projects**
-- Complete a major capstone project.
+### Projects
+- Complete a major capstone project with a team and faculty mentor.
 - Maintain at least five quality GitHub repositories.
 
-**Career Goals**
+### Career Preparation
 - Prepare a professional resume.
-- Improve LinkedIn and GitHub profiles.
-- Practise mock interviews.
-- Apply for placements.
+- Update LinkedIn and GitHub profiles.
+- Practise technical interviews and mock interviews.
+- Apply for campus and off-campus placements.
+
+### Goal
+- Become ready for entry-level software development roles and secure a placement or internship opportunity.
+
+## Key Milestones
+
+| Semester | Milestone |
+|---|---|
+| Semester 1 | GitHub profile, Python basics and lab portfolio |
+| Semester 2 | DSA repository and 50 coding problems |
+| Semester 3 | SQL skills and database project |
+| Semester 4 | Full-stack project and internship applications |
+| Semester 5 | Two specialisation projects and internship |
+| Semester 6 | Capstone project and placement preparation |
 
 ## Mentor
 
-I plan to approach a faculty member or senior student for guidance on projects, technical skills and career development.
+I plan to approach Dr. Niraj Kumar for guidance on technical skills, projects, and career development.
 
 ## Conclusion
 
-This roadmap will help me improve my programming and software development skills semester by semester. I will update it at the beginning of every semester and maintain my projects on GitHub.
+This roadmap will help me improve my programming, problem-solving and software development skills semester by semester. I will update it at the beginning of every semester and maintain all major 
+projects and achievements in my GitHub portfolio.
